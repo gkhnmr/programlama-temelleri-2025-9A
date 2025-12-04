@@ -1,0 +1,10 @@
+sonuc=2**5
+print(sonuc)
+sonuc=5//2
+print(sonuc)
+sonuc=4+3
+print(sonuc)
+sonuc=(7//3)/2
+print(sonuc)
+sonuc=((9*2)+(2**3))*((9%2)-(1**2025))
+print(sonuc)

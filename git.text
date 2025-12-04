@@ -1,0 +1,58 @@
+✅ 1. Git’i Kur (Eğer yoksa)
+
+Windows için indir:
+https://git-scm.com/downloads
+
+Kurulumdan sonra terminalde kontrol et:
+
+git --version
+
+✅ 2. GitHub’da Yeni Repo Oluştur
+
+GitHub’a gir → New Repository
+
+Repo ismi ver
+
+Public / Private seç
+
+README oluşturabilirsin (OLSA DA OLMAZSA DA SORUN YOK)
+
+Create Repository de
+
+Repo açıldıktan sonra sayfada "…or push an existing repository from the command line" kısmı görünecek. Onu birazdan kullanacağız.
+
+✅ 3. Proje Klasörüne Git’i Başlat
+
+Bilgisayarında terminali aç (CMD / PowerShell / Git Bash olabilir)
+
+Proje klasörüne git:
+
+cd C:\Users\gokhan\Desktop\BenimProjem
+
+
+Git başlat:
+
+git init
+
+✅ 4. Dosyaları Stage et
+git add .
+
+✅ 5. Commit at
+git commit -m "Initial commit"
+
+✅ 6. GitHub Repo URL’sini Ekle
+
+GitHub repo sayfanda şu şekilde bir komut göreceksin:
+
+git remote add origin https://github.com/kullaniciAdi/repoAdi.git
+
+
+Bunu terminalde çalıştır.
+
+✅ 7. Kodu GitHub’a Gönder
+git push -u origin master
+
+
+Eğer GitHub yeni repo “main” branch ile geliyorsa:
+
+git push -u origin main
